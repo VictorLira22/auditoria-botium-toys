@@ -50,7 +50,4 @@ Pergunta de cada seção: *a Botium Toys tem este controle (ou segue esta boa pr
 | A integridade dos dados garante que eles sejam consistentes, completos, precisos e validados | ☑ | ☐ | A TI integrou controles para garantir a integridade dos dados. |
 | Os dados estão disponíveis para as pessoas autorizadas a acessá-los | ☑ | ☐ | Os dados estão disponíveis, mas para todos os funcionários. A autorização precisa ser limitada a quem precisa deles para o trabalho. |
 
-## Recomendações
-
-*(Espaço para você escrever. Opcional: diga à gerente de TI quais controles implementar primeiro para reduzir os riscos e melhorar a postura de segurança.)*
 
